@@ -1,0 +1,1 @@
+Welcome to the Wanneer-is-de-Vakantie wiki! You can find information about how to develop with or for this project.
