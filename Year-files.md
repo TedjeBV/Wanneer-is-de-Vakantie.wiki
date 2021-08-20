@@ -30,8 +30,8 @@ This is an example of a holiday object (as described by the 'Contents' section)
 ```json
 {
     "type": "AUTUM_BREAK",
-    "start": "2020-10-10",
-    "end": "2020-10-18"
+    "start": "10-10-2020",
+    "end": "18-10-2020"
 }
 ```
 
@@ -41,43 +41,43 @@ This is the data for the school year 2020-2021. You can use this as a template a
 [
     {
         "type": "AUTUM_BREAK",
-        "start": "2020-10-10",
-        "end": "2020-10-18"
+        "start": "10-10-2020",
+        "end": "18-10-2020"
     },
     {
         "type": "CHRISTMAS_BREAK",
-        "start": "2020-12-19",
-        "end": "2021-01-03"
+        "start": "19-12-2020",
+        "end": "03-01-2021"
     },
     {
         "type": "SPRING_BREAK",
-        "start": "2021-02-20",
-        "end": "2021-02-28"
+        "start": "20-02-2021",
+        "end": "28-02-2021"
     },
     {
         "type": "EASTER",
-        "start": "2021-04-03",
-        "end": "2021-04-05"
+        "start": "03-04-2021",
+        "end": "05-04-2021"
     },
     {
         "type": "MAY_BREAK",
-        "start": "2021-04-13",
-        "end": "2021-05-9"
+        "start": "13-04-2021",
+        "end": "09-05-2021"
     },
     {
         "type": "ASCENSION_DAY",
-        "start": "2021-05-13",
-        "end": "2021-05-16"
+        "start": "13-05-2021",
+        "end": "16-05-2021"
     },
     {
         "type": "PENTECOST",
-        "start": "2021-05-22",
-        "end": "2021-05-24"
+        "start": "22-05-2021",
+        "end": "24-05-2021"
     },
     {
         "type": "SUMMER_BREAK",
-        "start": "2021-07-10",
-        "end": "2021-08-22"
+        "start": "10-07-2021",
+        "end": "22-08-2021"
     }
 ]
 ```
