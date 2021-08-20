@@ -1,5 +1,7 @@
 The holidays are stored in a *year file*. The files contain all the holidays from 1 school year.
 
+The year files are stored in `assets/data` and are named after the first year and the second year, without any dashes (e.g. `20202021.json`).
+
 # Contents
 The file itself is a JSON file with an array (example below). This array contains object with the following properties:
 * `type`: String, the internal name for this holiday (see below for a full list)
