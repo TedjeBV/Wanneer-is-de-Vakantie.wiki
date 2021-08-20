@@ -31,7 +31,7 @@ This is an example of a holiday object (as described by the 'Contents' section)
 {
     "type": "AUTUM_BREAK",
     "start": "10-10-2020",
-    "end": "18-10-2020"
+    "end": "10-18-2020"
 }
 ```
 
@@ -42,42 +42,42 @@ This is the data for the school year 2020-2021. You can use this as a template a
     {
         "type": "AUTUM_BREAK",
         "start": "10-10-2020",
-        "end": "18-10-2020"
+        "end": "10-18-2020"
     },
     {
         "type": "CHRISTMAS_BREAK",
-        "start": "19-12-2020",
-        "end": "03-01-2021"
+        "start": "12-19-2020",
+        "end": "01-03-2021"
     },
     {
         "type": "SPRING_BREAK",
-        "start": "20-02-2021",
-        "end": "28-02-2021"
+        "start": "02-20-2021",
+        "end": "02-28-2021"
     },
     {
         "type": "EASTER",
-        "start": "03-04-2021",
-        "end": "05-04-2021"
+        "start": "04-03-2021",
+        "end": "04-05-2021"
     },
     {
         "type": "MAY_BREAK",
-        "start": "13-04-2021",
-        "end": "09-05-2021"
+        "start": "04-13-2021",
+        "end": "05-09-2021"
     },
     {
         "type": "ASCENSION_DAY",
-        "start": "13-05-2021",
-        "end": "16-05-2021"
+        "start": "05-13-2021",
+        "end": "05-16-2021"
     },
     {
         "type": "PENTECOST",
-        "start": "22-05-2021",
-        "end": "24-05-2021"
+        "start": "05-22-2021",
+        "end": "05-24-2021"
     },
     {
         "type": "SUMMER_BREAK",
-        "start": "10-07-2021",
-        "end": "22-08-2021"
+        "start": "07-10-2021",
+        "end": "08-22-2021"
     }
 ]
 ```
